@@ -1,7 +1,6 @@
 # Mexican Spanish Text Analyzer
 
-A Python tool that analyzes Mexican Spanish text, counts word frequency, and detects regional slang.
-Built as my first project while completing the Python for Everybody Specialization from the University of Michigan.
+A Python tool that analyzes Mexican Spanish text, counts word frequency, and detects regional slang, i build it as my first project while completing the Python for Everybody Specialization from the University of Michigan.
 
 ## What it does
 
@@ -23,7 +22,3 @@ Slang percentage: 45.45 %
 ## Technologies
 
 Python - strings, lists, dictionaries, and tuples
-
-## How to run
-
-python analyzer.py
