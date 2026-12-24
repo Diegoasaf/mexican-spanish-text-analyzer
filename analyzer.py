@@ -1,4 +1,4 @@
-slang_words = ["mare", "chido", "orale", "órale", "manches", "neta", "wey", "güey", "chamba", "fresa", "chida", "chelas"]
+slang_words = ["chido", "orale", "neta", "wey", "chamba", "chida", "chelas", "cotorreo"]
 text = input("Enter your Spanish text: ")
 text = text.lower()
 for char in ".,!?;:\"'()":
